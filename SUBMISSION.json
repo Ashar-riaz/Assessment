@@ -1,0 +1,49 @@
+{
+  "candidate": {
+    "name": "Ashar",
+    "email": "asharriaz469@gmail.com",
+    "github_username": "Ashar-riaz"
+  },
+  "time_spent_minutes": {
+    "part_1": 220,
+    "part_2": 170
+  },
+  "stack": {
+    "nextjs_version": "14+",
+    "typescript": true,
+    "tailwind": true,
+    "shadcn_ui": true,
+    "data_loading_method": "api"
+  },
+  "features_completed": {
+    "login_page": true,
+    "signup_page": true,
+    "dashboard_layout": true,
+    "leads_table": true,
+    "search_filter": true,
+    "status_filter": true,
+    "details_view_modal": true,
+    "analytics_section": true,
+    "responsive_design": true,
+    "empty_state": true
+  },
+  "backend": {
+    "framework": "fastapi",
+    "db": "sqlite",
+    "websocket": true,
+    "endpoints_completed": {
+      "POST /auth/signup": true,
+      "POST /auth/login": true,
+      "GET /leads": true,
+      "GET /leads/{id}": true,
+      "POST /leads": true,
+      "PATCH /leads/{id}": true,
+      "DELETE /leads/{id}": true
+    }
+  },
+  "self_assessment": {
+    "confidence_level": "8",
+    "biggest_challenge": "Integrating real-time updates and keeping UI state consistent with WebSocket events.",
+    "proudest_aspect": "Clean UI + full-stack integration with REST + WebSocket + authentication."
+  }
+}
